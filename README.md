@@ -1,8 +1,19 @@
 # Iskandar Ameri
 
-**Experienced Product Manager for a growth-stage startup.**
+**Experienced Product Manager — open to new opportunities and collaborations.**
 
+[![Open to Work](https://img.shields.io/badge/Open%20to-Work-2ea44f?style=for-the-badge)]
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-iskandar--ameri-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iskandar-ameri/)
+
+---
+
+> ## Looking for new opportunities and collaborations
+>
+> I'm a Product Manager with experience scaling consumer products from **1M to 6M users**, growing DAU **3x**, and taking new products to market. I'm currently **open to full-time Product Manager roles, contract work, and product/strategy collaborations** with growth-stage teams.
+>
+> If you're building something interesting and could use a product partner — I'd love to hear about it.
+>
+> **Get in touch:** [LinkedIn](https://www.linkedin.com/in/iskandar-ameri/)
 
 ---
 
@@ -100,6 +111,4 @@ DECK was an outsourcing company specializing in indoor navigation and airport re
 ---
 
 ## Contact
-
-- **Email:** [iskameri@gmail.com](mailto:iskameri@gmail.com)
 - **LinkedIn:** [linkedin.com/in/iskandar-ameri](https://www.linkedin.com/in/iskandar-ameri/)
